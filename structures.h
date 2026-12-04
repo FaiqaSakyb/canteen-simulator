@@ -1,4 +1,3 @@
-// structures.h  -  shared by everyone (uploaded by the leader)
 #ifndef STRUCTURES_H
 #define STRUCTURES_H
 
